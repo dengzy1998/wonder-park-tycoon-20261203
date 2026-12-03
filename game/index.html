@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonder Park Tycoon — build your dream theme park</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header id="hud" aria-label="Park status bar">
+  <div class="brand">🎢 <b>WONDER PARK</b> <span class="tag">TYCOON</span></div>
+  <div class="huditem" id="hud-money" title="Money">$25,000</div>
+  <div class="huditem" id="hud-day" title="Day">Day 1</div>
+  <div class="huditem" id="hud-season" title="Season and weather">Summer · ☀ Sunny</div>
+  <div class="huditem" id="hud-guests" title="Guests served toward the 10,000 goal">👥 0 / 10,000 guests</div>
+  <div class="huditem" id="hud-happy" title="Guest happiness">😊 72% happy</div>
+  <div class="huditem" id="hud-safety" title="Safety rating">🛡 92% safe</div>
+  <div class="huditem" id="hud-stars" title="Park star rating">★☆☆☆☆</div>
+  <div class="huditem" id="hud-staff" title="Staff on payroll">👷 4 staff · $380/day</div>
+  <div class="huditem" id="hud-loan" title="Bank loan">🏦 No loan</div>
+  <div id="speed" title="Game speed"></div>
+</header>
+<div id="cover-banner" class="hidden">🎢 WONDER PARK TYCOON <span>— Day 12 · Summer · 3,241 guests served · ★★★★☆</span></div>
+<div id="layout">
+  <nav id="nav" aria-label="Tool panels"></nav>
+  <main id="stage">
+    <canvas id="game" aria-label="Wonder Park: click an empty plot to build a ride"></canvas>
+    <div id="ledger-strip" aria-label="Live profit ledger"></div>
+  </main>
+  <aside id="panel" aria-label="Tool panel"></aside>
+</div>
+<div id="title-screen" class="overlay">
+  <div class="title-card">
+    <div class="title-kicker">A THEME-PARK TYCOON GAME</div>
+    <h1>🎢 WONDER PARK<br>TYCOON</h1>
+    <p class="title-sub">Start with $25,000 and an empty field. Build coasters, feed the crowds,
+      hire staff, survive the rain — and earn your fifth star before the bank owns you.</p>
+    <div class="title-facts">
+      <span>🎡 8 ride types</span><span>👷 4 staff roles</span><span>🌦 Weather &amp; seasons</span>
+      <span>💰 Loans &amp; ledger</span><span>🔬 Research</span><span>🏆 10,000 guests to win</span>
+    </div>
+    <button class="btn big" id="start-btn">▶ Open the park</button>
+    <button class="btn" id="demo-btn">✨ Play the demo park (rich save)</button>
+    <p class="title-keys">Mouse: click a plot to build · Keys: 1–5 panels · B build · F finance · Space pause</p>
+  </div>
+</div>
+<div id="gameover" class="overlay hidden"></div>
+<div id="toast" class="hidden"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
